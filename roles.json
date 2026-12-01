@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:46:51.713Z",
+  "generatedAt": "2026-12-01T01:15:10.089Z",
   "brief": {
     "min": 400,
     "max": 700,
@@ -11,9 +11,9 @@
     "days": 220
   },
   "counts": {
-    "safe": 9,
+    "safe": 8,
     "warn": 55,
-    "risk": 19
+    "risk": 15
   },
   "roles": [
     {
@@ -56,7 +56,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-18T14:47:51.513Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f1585mq4",
@@ -98,7 +98,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T11:15:41.548Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "fqt2tm3",
@@ -119,28 +119,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T17:34:49.908Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
-    },
-    {
-      "id": "fdtljy9",
-      "title": "Contract Workday Financials Implementation Project Manager",
-      "company": "Opus Recruitment Solutions Ltd",
-      "rate": 650,
-      "length": "6 months",
-      "location": "London",
-      "source": "Reed",
-      "url": "https://www.reed.co.uk/jobs/contract-workday-financials-implementation-project-manager/57438024",
-      "rating": 2,
-      "evPlus": [
-        "outside ir35"
-      ],
-      "evMinus": [],
-      "confidence": "normal",
-      "notes": "Skip unless the recruiter contradicts the advert.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-09-30T17:41:44.070Z",
-      "lastSeen": "2026-11-10T00:28:29.445Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f1okfhui",
@@ -161,7 +140,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-10T19:24:27.538Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "famjq17",
@@ -182,7 +161,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-03T13:14:51.129Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f1wi5bbq",
@@ -203,7 +182,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-12T14:14:42.604Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "fyv0ygl",
@@ -495,7 +474,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-09T14:41:47.487Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f12hoxit",
@@ -571,7 +550,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-20T16:26:54.670Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f8wm0v",
@@ -609,7 +588,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T21:01:56.815Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "fm9yiqf",
@@ -723,7 +702,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-22T16:44:27.374Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f1wgat2t",
@@ -742,7 +721,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-26T18:21:47.990Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f4jio3e",
@@ -761,7 +740,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-04T19:26:32.293Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "fre4jqa",
@@ -837,7 +816,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-10T19:24:27.538Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f11ukuyt",
@@ -856,7 +835,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-10T19:24:27.538Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f13q6hkp",
@@ -894,7 +873,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-11T19:18:26.867Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f1eoabyg",
@@ -1027,7 +1006,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-23T16:50:11.055Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "fph4i7q",
@@ -1046,7 +1025,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "fftjf4g",
@@ -1065,7 +1044,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f19q8lap",
@@ -1103,7 +1082,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-25T16:27:22.645Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f16d7u4d",
@@ -1122,7 +1101,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "fvp5fnj",
@@ -1141,7 +1120,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f18fm6fw",
@@ -1160,7 +1139,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "fu9mydy",
@@ -1236,7 +1215,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-30T17:46:51.713Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f9wwx4q",
@@ -1257,7 +1236,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T17:34:49.908Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "fq37j4f",
@@ -1279,27 +1258,6 @@
       "fromFeed": true,
       "firstSeen": "2026-11-20T19:40:18.620Z",
       "lastSeen": "2026-11-23T23:28:31.055Z"
-    },
-    {
-      "id": "f1ndm8fi",
-      "title": "ServiceNow Business Analyst - SC Cleared",
-      "company": "Hays Specialist Recruitment Limited",
-      "rate": 670,
-      "length": "",
-      "location": "London",
-      "source": "Reed",
-      "url": "https://www.reed.co.uk/jobs/servicenow-business-analyst-sc-cleared/57537736",
-      "rating": 8,
-      "evPlus": [],
-      "evMinus": [
-        "inside ir35"
-      ],
-      "confidence": "normal",
-      "notes": "Skip unless the recruiter contradicts the advert.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-11-06T13:26:52.355Z",
-      "lastSeen": "2026-11-10T00:28:29.445Z"
     },
     {
       "id": "f16bsf1t",
@@ -1383,7 +1341,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-18T14:47:51.513Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "ftfahsp",
@@ -1404,7 +1362,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-18T14:47:51.513Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f15apoy9",
@@ -1425,7 +1383,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-25T16:27:22.645Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f1y0dhw7",
@@ -1488,28 +1446,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T17:34:49.908Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
-    },
-    {
-      "id": "f1w1i4co",
-      "title": "EU Distribution Transformation Lead (Project Manager) - Hybrid-Working",
-      "company": "ISR Recruitment",
-      "rate": 480,
-      "length": "12 months",
-      "location": "Uxbridge, London",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5956697343?utm_medium=api&utm_source=4d94b19c",
-      "rating": 8,
-      "evPlus": [],
-      "evMinus": [
-        "inside ir35"
-      ],
-      "confidence": "low",
-      "notes": "Snippet only — read the full advert before trusting this rating.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-11-09T14:41:47.487Z",
-      "lastSeen": "2026-11-09T21:59:07.882Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f7vo42u",
@@ -1530,7 +1467,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-12T14:14:42.604Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "f10cksz9",
@@ -1575,27 +1512,6 @@
       "lastSeen": "2026-11-20T22:51:13.368Z"
     },
     {
-      "id": "fj0tzyq",
-      "title": "Programme Manager Business Partner",
-      "company": "4Recruitment Services ",
-      "rate": 0,
-      "length": "6 months",
-      "location": "CF244HQ",
-      "source": "Reed",
-      "url": "https://www.reed.co.uk/jobs/programme-manager-business-partner/57399742",
-      "rating": 8,
-      "evPlus": [],
-      "evMinus": [
-        "paye"
-      ],
-      "confidence": "normal",
-      "notes": "Skip unless the recruiter contradicts the advert.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-09-28T19:20:15.164Z",
-      "lastSeen": "2026-11-09T21:59:07.882Z"
-    },
-    {
       "id": "f1wkce43",
       "title": "Senior Business Analyst",
       "company": "Jackson Hogg",
@@ -1614,7 +1530,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-04T13:28:18.247Z",
-      "lastSeen": "2026-11-30T17:46:51.713Z"
+      "lastSeen": "2026-12-01T01:15:10.089Z"
     },
     {
       "id": "fi7dtzo",
@@ -1657,28 +1573,6 @@
       "fromFeed": true,
       "firstSeen": "2026-11-23T16:50:11.055Z",
       "lastSeen": "2026-11-25T21:10:10.183Z"
-    },
-    {
-      "id": "f1vzelh4",
-      "title": "Programme Manager",
-      "company": "Hays Specialist Recruitment Limited",
-      "rate": 690,
-      "length": "4 months",
-      "location": "London",
-      "source": "Reed",
-      "url": "https://www.reed.co.uk/jobs/programme-manager/57545979",
-      "rating": 9,
-      "evPlus": [],
-      "evMinus": [
-        "inside ir35",
-        "40 hours per week"
-      ],
-      "confidence": "normal",
-      "notes": "Skip unless the recruiter contradicts the advert.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-11-09T21:59:07.882Z",
-      "lastSeen": "2026-11-10T00:28:29.445Z"
     }
   ]
 }
