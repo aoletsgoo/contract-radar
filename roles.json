@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:53:59.230Z",
+  "generatedAt": "2026-12-03T14:36:02.446Z",
   "brief": {
     "min": 400,
     "max": 700,
@@ -11,7 +11,7 @@
     "days": 220
   },
   "counts": {
-    "safe": 8,
+    "safe": 9,
     "warn": 52,
     "risk": 17
   },
@@ -56,7 +56,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-18T14:47:51.513Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f2xv76f",
@@ -77,7 +77,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T11:15:41.548Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "fqt2tm3",
@@ -98,7 +98,28 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T17:34:49.908Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
+    },
+    {
+      "id": "f1ddmdnj",
+      "title": "Senior Business Analyst",
+      "company": "Ncounter",
+      "rate": 650,
+      "length": "6 months",
+      "location": "London",
+      "source": "Reed",
+      "url": "https://www.reed.co.uk/jobs/senior-business-analyst/57646829",
+      "rating": 2,
+      "evPlus": [
+        "outside ir35"
+      ],
+      "evMinus": [],
+      "confidence": "normal",
+      "notes": "Apply — wording reads as outside IR35.",
+      "status": "new",
+      "fromFeed": true,
+      "firstSeen": "2026-12-03T14:36:02.446Z",
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f1okfhui",
@@ -119,7 +140,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-10T19:24:27.538Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f113c60n",
@@ -140,7 +161,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-02T00:42:30.098Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "famjq17",
@@ -161,7 +182,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-03T13:14:51.129Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f1wi5bbq",
@@ -182,7 +203,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-12T14:14:42.604Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "fu4p85b",
@@ -491,7 +512,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f1c5lnyw",
@@ -501,7 +522,7 @@
       "length": "3 months",
       "location": "London, UK",
       "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986751927?se=Nq3J9t3u8RGae8sIyluaHA&utm_medium=api&utm_source=4d94b19c&v=37818DF1F4184E56806BE29895D22540454344D8",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986751927?se=nqKw5ibv8RGXE52HneDI9Q&utm_medium=api&utm_source=4d94b19c&v=37818DF1F4184E56806BE29895D22540454344D8",
       "rating": 5,
       "evPlus": [],
       "evMinus": [],
@@ -510,7 +531,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f1ngg1rv",
@@ -567,7 +588,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f1i0wylw",
@@ -577,7 +598,7 @@
       "length": "3 months",
       "location": "London, UK",
       "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986751874?se=Nq3J9t3u8RGae8sIyluaHA&utm_medium=api&utm_source=4d94b19c&v=80D5E509CB1312084EDA46F8300977E35D6C845A",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986751874?se=nqKw5ibv8RGXE52HneDI9Q&utm_medium=api&utm_source=4d94b19c&v=80D5E509CB1312084EDA46F8300977E35D6C845A",
       "rating": 5,
       "evPlus": [],
       "evMinus": [],
@@ -586,7 +607,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f1kvgni",
@@ -605,7 +626,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T21:01:56.815Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "fm9yiqf",
@@ -681,7 +702,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-22T16:44:27.374Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f1wgat2t",
@@ -700,7 +721,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-26T18:21:47.990Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f4jio3e",
@@ -719,7 +740,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-04T19:26:32.293Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "fre4jqa",
@@ -757,7 +778,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-10T19:24:27.538Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f11ukuyt",
@@ -776,7 +797,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-10T19:24:27.538Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f13q6hkp",
@@ -814,7 +835,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-11T19:18:26.867Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f1eoabyg",
@@ -947,7 +968,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-23T16:50:11.055Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "fph4i7q",
@@ -966,7 +987,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "fftjf4g",
@@ -985,7 +1006,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f19q8lap",
@@ -1023,7 +1044,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-25T16:27:22.645Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f16d7u4d",
@@ -1033,7 +1054,7 @@
       "length": "",
       "location": "BS347QH",
       "source": "Reed",
-      "url": "https://www.reed.co.uk/jobs/project-manager-temp-contract/57616561",
+      "url": "https://www.reed.co.uk/jobs/project-manager-temp-contract/57616570",
       "rating": 5,
       "evPlus": [],
       "evMinus": [],
@@ -1042,7 +1063,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "fvp5fnj",
@@ -1061,7 +1082,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f18fm6fw",
@@ -1080,7 +1101,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "fu9mydy",
@@ -1156,7 +1177,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-30T17:46:51.713Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f9wwx4q",
@@ -1177,7 +1198,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T17:34:49.908Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "fq37j4f",
@@ -1282,7 +1303,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-18T14:47:51.513Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "ftfahsp",
@@ -1387,7 +1408,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T17:34:49.908Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f7vo42u",
@@ -1408,7 +1429,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-12T14:14:42.604Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f10cksz9",
@@ -1471,7 +1492,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-04T13:28:18.247Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "fi7dtzo",
@@ -1523,7 +1544,7 @@
       "length": "",
       "location": "Normanton, West Yorkshire",
       "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986419380?se=GMMN993u8RGA27blSwMc3w&utm_medium=api&utm_source=4d94b19c&v=FC490233229506AA058EEACA5A54827EA682FD98",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986419380?se=VGbw5ibv8RGXE52HneDI9Q&utm_medium=api&utm_source=4d94b19c&v=FC490233229506AA058EEACA5A54827EA682FD98",
       "rating": 9,
       "evPlus": [],
       "evMinus": [
@@ -1535,7 +1556,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     },
     {
       "id": "f1m0wr28",
@@ -1557,7 +1578,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-03T05:53:59.230Z"
+      "lastSeen": "2026-12-03T14:36:02.446Z"
     }
   ]
 }
