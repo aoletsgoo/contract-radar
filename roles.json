@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:24:02.035Z",
+  "generatedAt": "2026-12-04T23:35:16.651Z",
   "brief": {
     "min": 400,
     "max": 700,
@@ -12,7 +12,7 @@
   },
   "counts": {
     "safe": 9,
-    "warn": 49,
+    "warn": 44,
     "risk": 18
   },
   "roles": [
@@ -56,7 +56,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-18T14:47:51.513Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f2xv76f",
@@ -77,7 +77,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T11:15:41.548Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "fqt2tm3",
@@ -98,7 +98,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T17:34:49.908Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f1ddmdnj",
@@ -119,7 +119,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T14:36:02.446Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f1okfhui",
@@ -140,7 +140,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-10T19:24:27.538Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f113c60n",
@@ -161,7 +161,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-02T00:42:30.098Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "famjq17",
@@ -182,7 +182,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-03T13:14:51.129Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f1wi5bbq",
@@ -204,48 +204,6 @@
       "fromFeed": true,
       "firstSeen": "2026-11-12T14:14:42.604Z",
       "lastSeen": "2026-12-03T18:32:28.937Z"
-    },
-    {
-      "id": "f1u1lkwi",
-      "title": "AI Business Analyst",
-      "company": "ISR RECRUITMENT LIMITED",
-      "rate": 600,
-      "length": "6 months",
-      "location": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5962076315?se=8ruG3q_f8RGNl561rfNY_A&utm_medium=api&utm_source=4d94b19c&v=82A83056D336B00C8713179E761035EB0D077323",
-      "rating": 4,
-      "evPlus": [
-        "outside ir35"
-      ],
-      "evMinus": [],
-      "confidence": "low",
-      "notes": "Snippet only — read the full advert before trusting this rating.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-11-11T23:11:21.892Z",
-      "lastSeen": "2026-11-13T22:16:13.893Z"
-    },
-    {
-      "id": "ftmc854",
-      "title": "AI Business Analyst - Home-Based",
-      "company": "ISR Recruitment",
-      "rate": 600,
-      "length": "6 months",
-      "location": "Altrincham, Greater Manchester",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5964339777?utm_medium=api&utm_source=4d94b19c",
-      "rating": 4,
-      "evPlus": [
-        "outside ir35"
-      ],
-      "evMinus": [],
-      "confidence": "low",
-      "notes": "Snippet only — read the full advert before trusting this rating.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-11-13T13:38:12.745Z",
-      "lastSeen": "2026-11-13T22:16:13.893Z"
     },
     {
       "id": "f9vhclw",
@@ -470,7 +428,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f1c5lnyw",
@@ -480,7 +438,7 @@
       "length": "3 months",
       "location": "London, UK",
       "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986751927?se=jGLMriDw8RGIcuhQ5mYYug&utm_medium=api&utm_source=4d94b19c&v=37818DF1F4184E56806BE29895D22540454344D8",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986751927?se=7GIDZjvw8RGz8ewhDynNCw&utm_medium=api&utm_source=4d94b19c&v=37818DF1F4184E56806BE29895D22540454344D8",
       "rating": 5,
       "evPlus": [],
       "evMinus": [],
@@ -489,7 +447,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f1ngg1rv",
@@ -511,25 +469,6 @@
       "lastSeen": "2026-12-01T07:23:09.576Z"
     },
     {
-      "id": "f8wm0v",
-      "title": "Senior Project Manager",
-      "company": "4Recruitment Services ",
-      "rate": 500,
-      "length": "",
-      "location": "Bampton",
-      "source": "Reed",
-      "url": "https://www.reed.co.uk/jobs/senior-project-manager/57417649",
-      "rating": 5,
-      "evPlus": [],
-      "evMinus": [],
-      "confidence": "normal",
-      "notes": "Call the recruiter before applying.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-10-02T17:33:43.687Z",
-      "lastSeen": "2026-11-13T22:16:13.893Z"
-    },
-    {
       "id": "f4qr9j",
       "title": "Business Analyst - NPPV3 Cleared - Contract",
       "company": "Involved Solutions",
@@ -546,7 +485,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f1i0wylw",
@@ -556,7 +495,7 @@
       "length": "3 months",
       "location": "London, UK",
       "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986751874?se=jGLMriDw8RGIcuhQ5mYYug&utm_medium=api&utm_source=4d94b19c&v=80D5E509CB1312084EDA46F8300977E35D6C845A",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986751874?se=7GIDZjvw8RGz8ewhDynNCw&utm_medium=api&utm_source=4d94b19c&v=80D5E509CB1312084EDA46F8300977E35D6C845A",
       "rating": 5,
       "evPlus": [],
       "evMinus": [],
@@ -565,7 +504,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f1kvgni",
@@ -584,7 +523,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T21:01:56.815Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "fm9yiqf",
@@ -625,25 +564,6 @@
       "lastSeen": "2026-11-20T14:35:23.217Z"
     },
     {
-      "id": "f11un8ve",
-      "title": "Project Manager",
-      "company": "Robert Half",
-      "rate": 0,
-      "length": "12 months",
-      "location": "London",
-      "source": "Reed",
-      "url": "https://www.reed.co.uk/jobs/project-manager/57417279",
-      "rating": 5,
-      "evPlus": [],
-      "evMinus": [],
-      "confidence": "normal",
-      "notes": "Call the recruiter before applying.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-10-02T17:33:43.687Z",
-      "lastSeen": "2026-11-13T22:16:13.893Z"
-    },
-    {
       "id": "f1kwmc8e",
       "title": "HR Project Manager/HR Programme Manager",
       "company": "Fetch Recruitment Limited",
@@ -679,7 +599,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-26T18:21:47.990Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f4jio3e",
@@ -698,7 +618,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-04T19:26:32.293Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "fre4jqa",
@@ -736,7 +656,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-10T19:24:27.538Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f11ukuyt",
@@ -755,7 +675,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-10T19:24:27.538Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f15ba5sy",
@@ -774,26 +694,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-11T19:18:26.867Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
-    },
-    {
-      "id": "f1eoabyg",
-      "title": "Interim Group Finance Project Manager - JR121140",
-      "company": "Eton Bridge Partners Limited",
-      "rate": 0,
-      "length": "12 months",
-      "location": "Berkshire, South East England",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5962675864?utm_medium=api&utm_source=4d94b19c",
-      "rating": 5,
-      "evPlus": [],
-      "evMinus": [],
-      "confidence": "low",
-      "notes": "Snippet only — read the full advert before trusting this rating.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-11-12T14:14:42.604Z",
-      "lastSeen": "2026-11-13T22:16:13.893Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f4btarc",
@@ -907,7 +808,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-23T16:50:11.055Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "fph4i7q",
@@ -926,7 +827,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "fftjf4g",
@@ -945,7 +846,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f19q8lap",
@@ -983,7 +884,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-25T16:27:22.645Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f16d7u4d",
@@ -1002,7 +903,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "fvp5fnj",
@@ -1021,7 +922,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f18fm6fw",
@@ -1040,7 +941,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "fu9mydy",
@@ -1116,7 +1017,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-30T17:46:51.713Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f9wwx4q",
@@ -1137,7 +1038,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T17:34:49.908Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "fq37j4f",
@@ -1179,7 +1080,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T18:32:28.937Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f16bsf1t",
@@ -1263,7 +1164,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-18T14:47:51.513Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "ftfahsp",
@@ -1368,7 +1269,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T17:34:49.908Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f7vo42u",
@@ -1389,7 +1290,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-12T14:14:42.604Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f10cksz9",
@@ -1452,7 +1353,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-04T13:28:18.247Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "fi7dtzo",
@@ -1504,7 +1405,7 @@
       "length": "",
       "location": "Normanton, West Yorkshire",
       "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986419380?se=KMsXryDw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=4d94b19c&v=FC490233229506AA058EEACA5A54827EA682FD98",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986419380?se=qHNKZjvw8RGz8ewhDynNCw&utm_medium=api&utm_source=4d94b19c&v=FC490233229506AA058EEACA5A54827EA682FD98",
       "rating": 9,
       "evPlus": [],
       "evMinus": [
@@ -1516,7 +1417,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     },
     {
       "id": "f1m0wr28",
@@ -1538,7 +1439,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-04T20:24:02.035Z"
+      "lastSeen": "2026-12-04T23:35:16.651Z"
     }
   ]
 }
