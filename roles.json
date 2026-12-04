@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:32:28.937Z",
+  "generatedAt": "2026-12-04T06:34:39.956Z",
   "brief": {
     "min": 400,
     "max": 700,
@@ -12,7 +12,7 @@
   },
   "counts": {
     "safe": 9,
-    "warn": 52,
+    "warn": 49,
     "risk": 18
   },
   "roles": [
@@ -56,7 +56,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-18T14:47:51.513Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f2xv76f",
@@ -77,7 +77,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T11:15:41.548Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "fqt2tm3",
@@ -98,7 +98,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T17:34:49.908Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f1ddmdnj",
@@ -119,7 +119,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T14:36:02.446Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f1okfhui",
@@ -140,7 +140,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-10T19:24:27.538Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f113c60n",
@@ -161,7 +161,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-02T00:42:30.098Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "famjq17",
@@ -182,7 +182,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-03T13:14:51.129Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f1wi5bbq",
@@ -204,27 +204,6 @@
       "fromFeed": true,
       "firstSeen": "2026-11-12T14:14:42.604Z",
       "lastSeen": "2026-12-03T18:32:28.937Z"
-    },
-    {
-      "id": "fu4p85b",
-      "title": "Portfolio Delivery Manager - Home-Based",
-      "company": "ISR Recruitment",
-      "rate": 650,
-      "length": "4 months",
-      "location": "Altrincham, Greater Manchester",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5961477444?utm_medium=api&utm_source=4d94b19c",
-      "rating": 4,
-      "evPlus": [
-        "outside ir35"
-      ],
-      "evMinus": [],
-      "confidence": "low",
-      "notes": "Snippet only — read the full advert before trusting this rating.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-11-11T13:12:13.872Z",
-      "lastSeen": "2026-11-12T22:28:39.589Z"
     },
     {
       "id": "f1u1lkwi",
@@ -351,27 +330,6 @@
       "fromFeed": true,
       "firstSeen": "2026-10-16T16:11:49.372Z",
       "lastSeen": "2026-11-27T20:45:20.731Z"
-    },
-    {
-      "id": "fkgzh5a",
-      "title": "SAP S/4HANA Public Cloud Project Manager Contract Outside IR35",
-      "company": "IO Associates",
-      "rate": 0,
-      "length": "",
-      "location": "Huddersfield, West Yorkshire",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5960039639?se=ar79buje8RGtfI4ANTZ8vw&utm_medium=api&utm_source=4d94b19c&v=CB89049D0A320F7ADF44F90D6BA335EC0E25804E",
-      "rating": 4,
-      "evPlus": [
-        "outside ir35"
-      ],
-      "evMinus": [],
-      "confidence": "low",
-      "notes": "Snippet only — read the full advert before trusting this rating.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-11-10T13:57:19.301Z",
-      "lastSeen": "2026-11-12T22:28:39.589Z"
     },
     {
       "id": "faj278l",
@@ -512,7 +470,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f1c5lnyw",
@@ -522,7 +480,7 @@
       "length": "3 months",
       "location": "London, UK",
       "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986751927?utm_medium=api&utm_source=4d94b19c",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986751927?se=sBSU0Kzv8RG51uW_LYUcsg&utm_medium=api&utm_source=4d94b19c&v=37818DF1F4184E56806BE29895D22540454344D8",
       "rating": 5,
       "evPlus": [],
       "evMinus": [],
@@ -531,7 +489,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f1ngg1rv",
@@ -588,7 +546,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f1i0wylw",
@@ -598,7 +556,7 @@
       "length": "3 months",
       "location": "London, UK",
       "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986751874?utm_medium=api&utm_source=4d94b19c",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986751874?se=sBSU0Kzv8RG51uW_LYUcsg&utm_medium=api&utm_source=4d94b19c&v=80D5E509CB1312084EDA46F8300977E35D6C845A",
       "rating": 5,
       "evPlus": [],
       "evMinus": [],
@@ -607,7 +565,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f1kvgni",
@@ -626,7 +584,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T21:01:56.815Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "fm9yiqf",
@@ -721,7 +679,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-26T18:21:47.990Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f4jio3e",
@@ -740,7 +698,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-04T19:26:32.293Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "fre4jqa",
@@ -778,7 +736,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-10T19:24:27.538Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f11ukuyt",
@@ -797,26 +755,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-10T19:24:27.538Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
-    },
-    {
-      "id": "f13q6hkp",
-      "title": "Project Manager - Procore Deployment",
-      "company": "Morgan Philips Group",
-      "rate": 0,
-      "length": "",
-      "location": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5960795470?utm_medium=api&utm_source=4d94b19c",
-      "rating": 5,
-      "evPlus": [],
-      "evMinus": [],
-      "confidence": "low",
-      "notes": "Snippet only — read the full advert before trusting this rating.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-11-11T13:12:13.872Z",
-      "lastSeen": "2026-11-12T19:36:43.075Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f15ba5sy",
@@ -835,7 +774,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-11T19:18:26.867Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f1eoabyg",
@@ -968,7 +907,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-23T16:50:11.055Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "fph4i7q",
@@ -987,7 +926,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "fftjf4g",
@@ -1006,7 +945,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f19q8lap",
@@ -1044,7 +983,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-25T16:27:22.645Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f16d7u4d",
@@ -1063,7 +1002,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "fvp5fnj",
@@ -1082,7 +1021,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f18fm6fw",
@@ -1101,7 +1040,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "fu9mydy",
@@ -1177,7 +1116,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-30T17:46:51.713Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f9wwx4q",
@@ -1198,7 +1137,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T17:34:49.908Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "fq37j4f",
@@ -1240,7 +1179,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T18:32:28.937Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f16bsf1t",
@@ -1324,7 +1263,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-18T14:47:51.513Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "ftfahsp",
@@ -1429,7 +1368,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-10-27T17:34:49.908Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f7vo42u",
@@ -1450,7 +1389,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-12T14:14:42.604Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f10cksz9",
@@ -1513,7 +1452,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-04T13:28:18.247Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "fi7dtzo",
@@ -1565,7 +1504,7 @@
       "length": "",
       "location": "Normanton, West Yorkshire",
       "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986419380?se=pgRl7Ufv8RGaVeYD5RZfVw&utm_medium=api&utm_source=4d94b19c&v=FC490233229506AA058EEACA5A54827EA682FD98",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986419380?se=7Evp0Kzv8RG1Id7tNleVaA&utm_medium=api&utm_source=4d94b19c&v=FC490233229506AA058EEACA5A54827EA682FD98",
       "rating": 9,
       "evPlus": [],
       "evMinus": [
@@ -1577,7 +1516,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     },
     {
       "id": "f1m0wr28",
@@ -1599,7 +1538,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-03T18:32:28.937Z"
+      "lastSeen": "2026-12-04T06:34:39.956Z"
     }
   ]
 }
