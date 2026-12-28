@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:06:15.724Z",
+  "generatedAt": "2026-12-28T22:01:39.842Z",
   "brief": {
     "min": 400,
     "max": 700,
@@ -12,7 +12,7 @@
   },
   "counts": {
     "safe": 16,
-    "warn": 38,
+    "warn": 37,
     "risk": 20
   },
   "roles": [
@@ -35,7 +35,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-18T14:47:51.513Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f2xv76f",
@@ -98,7 +98,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T14:36:02.446Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f1okfhui",
@@ -140,7 +140,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-09T19:41:04.940Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "foeeceb",
@@ -161,7 +161,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-21T13:48:57.171Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f7a3kp1",
@@ -182,7 +182,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-22T13:11:04.563Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f113c60n",
@@ -203,7 +203,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-02T00:42:30.098Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f1qhiy2b",
@@ -224,7 +224,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-21T13:48:57.171Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "famjq17",
@@ -266,7 +266,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-08T17:26:46.711Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "fs739zg",
@@ -308,7 +308,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-09T19:41:04.940Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f1g1vnnc",
@@ -329,7 +329,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-22T13:11:04.563Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f142jfgb",
@@ -350,7 +350,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-23T18:44:30.801Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "fwrgwqy",
@@ -535,7 +535,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f4qr9j",
@@ -554,7 +554,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f1kvgni",
@@ -612,25 +612,6 @@
       "fromFeed": true,
       "firstSeen": "2026-12-07T17:52:51.193Z",
       "lastSeen": "2026-12-10T06:28:50.696Z"
-    },
-    {
-      "id": "f1wgat2t",
-      "title": "Senior Project Manager - Corporate Restructuring & Transformation",
-      "company": "Macildowie Recruitment and Retention",
-      "rate": 0,
-      "length": "9 months",
-      "location": "NN11AF",
-      "source": "Reed",
-      "url": "https://www.reed.co.uk/jobs/senior-project-manager-corporate-restructuring-amp-transformation/57492929",
-      "rating": 5,
-      "evPlus": [],
-      "evMinus": [],
-      "confidence": "normal",
-      "notes": "Call the recruiter before applying.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-10-26T18:21:47.990Z",
-      "lastSeen": "2026-12-07T17:52:51.193Z"
     },
     {
       "id": "f4jio3e",
@@ -706,7 +687,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-11T19:18:26.867Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f1bb7fto",
@@ -725,7 +706,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-23T16:50:11.055Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "fph4i7q",
@@ -744,7 +725,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "fftjf4g",
@@ -763,7 +744,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f1eobtl3",
@@ -782,7 +763,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-25T16:27:22.645Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f16d7u4d",
@@ -801,7 +782,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "fvp5fnj",
@@ -820,7 +801,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f18fm6fw",
@@ -839,7 +820,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "fu9mydy",
@@ -991,7 +972,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-16T01:44:07.480Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f5wlequ",
@@ -1111,7 +1092,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-23T12:52:49.620Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f1ltgzgh",
@@ -1132,7 +1113,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-23T12:52:49.620Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f1uvr81d",
@@ -1153,7 +1134,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T18:32:28.937Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f1g6s67o",
@@ -1174,7 +1155,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-22T18:50:30.542Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "fefm8ur",
@@ -1218,7 +1199,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-11T22:39:39.431Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f11mnvt6",
@@ -1344,7 +1325,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-07T17:52:51.193Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f1md1j49",
@@ -1386,7 +1367,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-12T14:14:42.604Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "f1wkce43",
@@ -1491,7 +1472,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-18T20:52:15.705Z",
-      "lastSeen": "2026-12-28T15:06:15.724Z"
+      "lastSeen": "2026-12-28T22:01:39.842Z"
     },
     {
       "id": "fmwnd7s",
