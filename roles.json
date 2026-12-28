@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:43:37.019Z",
+  "generatedAt": "2026-12-28T15:06:15.724Z",
   "brief": {
     "min": 400,
     "max": 700,
@@ -12,8 +12,8 @@
   },
   "counts": {
     "safe": 16,
-    "warn": 40,
-    "risk": 22
+    "warn": 38,
+    "risk": 20
   },
   "roles": [
     {
@@ -35,7 +35,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-18T14:47:51.513Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f2xv76f",
@@ -98,7 +98,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T14:36:02.446Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f1okfhui",
@@ -140,7 +140,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-09T19:41:04.940Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "foeeceb",
@@ -161,7 +161,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-21T13:48:57.171Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f7a3kp1",
@@ -182,7 +182,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-22T13:11:04.563Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f113c60n",
@@ -203,7 +203,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-02T00:42:30.098Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f1qhiy2b",
@@ -224,7 +224,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-21T13:48:57.171Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "famjq17",
@@ -266,7 +266,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-08T17:26:46.711Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "fs739zg",
@@ -308,7 +308,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-09T19:41:04.940Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f1g1vnnc",
@@ -329,7 +329,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-22T13:11:04.563Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f142jfgb",
@@ -350,7 +350,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-23T18:44:30.801Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "fwrgwqy",
@@ -535,26 +535,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
-    },
-    {
-      "id": "f1c5lnyw",
-      "title": "Lead Business Analyst - NPPV3 Cleared - Contract",
-      "company": "Involved Solutions",
-      "rate": 550,
-      "length": "3 months",
-      "location": "London, UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986751927?se=7GIDZjvw8RGz8ewhDynNCw&utm_medium=api&utm_source=4d94b19c&v=37818DF1F4184E56806BE29895D22540454344D8",
-      "rating": 5,
-      "evPlus": [],
-      "evMinus": [],
-      "confidence": "low",
-      "notes": "Snippet only — read the full advert before trusting this rating.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-04T23:35:16.651Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f4qr9j",
@@ -573,26 +554,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
-    },
-    {
-      "id": "f1i0wylw",
-      "title": "Business Analyst - NPPV3 Cleared - Contract",
-      "company": "Involved Solutions",
-      "rate": 500,
-      "length": "3 months",
-      "location": "London, UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986751874?se=7GIDZjvw8RGz8ewhDynNCw&utm_medium=api&utm_source=4d94b19c&v=80D5E509CB1312084EDA46F8300977E35D6C845A",
-      "rating": 5,
-      "evPlus": [],
-      "evMinus": [],
-      "confidence": "low",
-      "notes": "Snippet only — read the full advert before trusting this rating.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-04T23:35:16.651Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f1kvgni",
@@ -744,7 +706,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-11T19:18:26.867Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f1bb7fto",
@@ -763,7 +725,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-23T16:50:11.055Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "fph4i7q",
@@ -782,7 +744,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "fftjf4g",
@@ -801,7 +763,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f1eobtl3",
@@ -820,7 +782,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-25T16:27:22.645Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f16d7u4d",
@@ -839,7 +801,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "fvp5fnj",
@@ -858,7 +820,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f18fm6fw",
@@ -877,7 +839,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "fu9mydy",
@@ -1029,7 +991,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-16T01:44:07.480Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f5wlequ",
@@ -1149,7 +1111,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-23T12:52:49.620Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f1ltgzgh",
@@ -1170,7 +1132,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-23T12:52:49.620Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f1uvr81d",
@@ -1191,7 +1153,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T18:32:28.937Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f1g6s67o",
@@ -1212,7 +1174,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-22T18:50:30.542Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "fefm8ur",
@@ -1256,7 +1218,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-11T22:39:39.431Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f11mnvt6",
@@ -1382,7 +1344,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-07T17:52:51.193Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f1md1j49",
@@ -1424,7 +1386,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-12T14:14:42.604Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "f1wkce43",
@@ -1529,7 +1491,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-18T20:52:15.705Z",
-      "lastSeen": "2026-12-25T21:43:37.019Z"
+      "lastSeen": "2026-12-28T15:06:15.724Z"
     },
     {
       "id": "fmwnd7s",
@@ -1551,50 +1513,6 @@
       "fromFeed": true,
       "firstSeen": "2026-12-23T18:44:30.801Z",
       "lastSeen": "2026-12-25T21:43:37.019Z"
-    },
-    {
-      "id": "fe4ozp0",
-      "title": "NSSS Assistant Project Manager",
-      "company": "Rullion Limited",
-      "rate": 500,
-      "length": "",
-      "location": "Normanton, West Yorkshire",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986419380?se=qHNKZjvw8RGz8ewhDynNCw&utm_medium=api&utm_source=4d94b19c&v=FC490233229506AA058EEACA5A54827EA682FD98",
-      "rating": 9,
-      "evPlus": [],
-      "evMinus": [
-        "paye",
-        "40 hours per week"
-      ],
-      "confidence": "low",
-      "notes": "Snippet only — read the full advert before trusting this rating.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-04T23:35:16.651Z"
-    },
-    {
-      "id": "f1m0wr28",
-      "title": "NSSS Assistant Project Manager",
-      "company": "Rullion",
-      "rate": 500,
-      "length": "",
-      "location": "Stockland Bristol, Bridgwater",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5985859633?utm_medium=api&utm_source=4d94b19c",
-      "rating": 9,
-      "evPlus": [],
-      "evMinus": [
-        "paye",
-        "40 hours per week"
-      ],
-      "confidence": "low",
-      "notes": "Snippet only — read the full advert before trusting this rating.",
-      "status": "new",
-      "fromFeed": true,
-      "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-04T23:35:16.651Z"
     }
   ]
 }
