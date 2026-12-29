@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:13:07.583Z",
+  "generatedAt": "2026-12-29T19:40:17.440Z",
   "brief": {
     "min": 400,
     "max": 700,
@@ -12,7 +12,7 @@
   },
   "counts": {
     "safe": 16,
-    "warn": 37,
+    "warn": 38,
     "risk": 20
   },
   "roles": [
@@ -35,7 +35,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-18T14:47:51.513Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f2xv76f",
@@ -98,7 +98,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T14:36:02.446Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f1okfhui",
@@ -140,7 +140,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-09T19:41:04.940Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "foeeceb",
@@ -161,7 +161,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-21T13:48:57.171Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f7a3kp1",
@@ -182,7 +182,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-22T13:11:04.563Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f113c60n",
@@ -203,7 +203,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-02T00:42:30.098Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f1qhiy2b",
@@ -224,7 +224,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-21T13:48:57.171Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "famjq17",
@@ -266,7 +266,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-08T17:26:46.711Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "fs739zg",
@@ -308,7 +308,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-09T19:41:04.940Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f1g1vnnc",
@@ -329,7 +329,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-22T13:11:04.563Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f142jfgb",
@@ -350,7 +350,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-23T18:44:30.801Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "fwrgwqy",
@@ -500,6 +500,27 @@
       "lastSeen": "2026-12-24T21:43:01.854Z"
     },
     {
+      "id": "f1vbqyex",
+      "title": "ERP Business Analyst",
+      "company": "LTS Resourcing",
+      "rate": 0,
+      "length": "6 months",
+      "location": "Farringdon, Central London",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6024569036?utm_medium=api&utm_source=4d94b19c",
+      "rating": 4,
+      "evPlus": [
+        "outside ir35"
+      ],
+      "evMinus": [],
+      "confidence": "low",
+      "notes": "Snippet only — read the full advert before trusting this rating.",
+      "status": "new",
+      "fromFeed": true,
+      "firstSeen": "2026-12-29T19:40:17.440Z",
+      "lastSeen": "2026-12-29T19:40:17.440Z"
+    },
+    {
       "id": "f1ep2dye",
       "title": "D365 F＆O Business Analyst",
       "company": "iO Associates",
@@ -535,7 +556,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f4qr9j",
@@ -554,7 +575,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T05:53:59.230Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f1kvgni",
@@ -687,7 +708,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-11T19:18:26.867Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f1bb7fto",
@@ -706,7 +727,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-23T16:50:11.055Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "fph4i7q",
@@ -725,7 +746,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "fftjf4g",
@@ -744,7 +765,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-24T16:42:28.883Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f1eobtl3",
@@ -763,7 +784,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-25T16:27:22.645Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f16d7u4d",
@@ -773,7 +794,7 @@
       "length": "",
       "location": "BS347QH",
       "source": "Reed",
-      "url": "https://www.reed.co.uk/jobs/project-manager-temp-contract/57616561",
+      "url": "https://www.reed.co.uk/jobs/project-manager-temp-contract/57616570",
       "rating": 5,
       "evPlus": [],
       "evMinus": [],
@@ -782,7 +803,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "fvp5fnj",
@@ -801,7 +822,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f18fm6fw",
@@ -820,7 +841,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-26T16:00:15.143Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "fu9mydy",
@@ -972,7 +993,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-16T01:44:07.480Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f5wlequ",
@@ -1092,7 +1113,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-23T12:52:49.620Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f1ltgzgh",
@@ -1113,7 +1134,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-23T12:52:49.620Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f1uvr81d",
@@ -1134,7 +1155,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-03T18:32:28.937Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f1g6s67o",
@@ -1155,7 +1176,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-22T18:50:30.542Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "fefm8ur",
@@ -1199,7 +1220,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-11T22:39:39.431Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f11mnvt6",
@@ -1325,7 +1346,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-07T17:52:51.193Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f1md1j49",
@@ -1367,7 +1388,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-11-12T14:14:42.604Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "f1wkce43",
@@ -1472,7 +1493,7 @@
       "status": "new",
       "fromFeed": true,
       "firstSeen": "2026-12-18T20:52:15.705Z",
-      "lastSeen": "2026-12-29T14:13:07.583Z"
+      "lastSeen": "2026-12-29T19:40:17.440Z"
     },
     {
       "id": "fmwnd7s",
